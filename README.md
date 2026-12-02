@@ -119,10 +119,6 @@ paper-reading-hub/
 
 ---
 
-## 贡献
-
-欢迎提交你所在领域的顶刊清单、好用的工具、踩过的坑。改 `docs/` 下对应文件即可，不用改 README。
-
 ## License
 
 文档采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh) 协议，代码与模板采用 MIT。
