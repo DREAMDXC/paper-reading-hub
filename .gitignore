@@ -1,0 +1,19 @@
+# 个人阅读目录不入库（模板本身要保留）
+my-notes/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# PDF 与文献库（体积大，交给 Zotero / 网盘）
+*.pdf
+*.caj
+*.nh
+*.zotero-ft-cache
+
+# Office 临时文件
+~$*
+*.tmp
